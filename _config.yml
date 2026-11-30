@@ -1,11 +1,19 @@
-#theme: jekyll-theme-hacker
+theme: jekyll-theme-hacker
 #theme: jekyll-theme-time-machine
-theme: jekyll-theme-chirpy
+#theme: jekyll-theme-chirpy
 
 timezone: America/New_York
 
 optional_front_matter:
   enabled: false
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: true
+
 
 
 # 1. Force Jekyll to copy Docsify's underscore files (like _sidebar.md)
