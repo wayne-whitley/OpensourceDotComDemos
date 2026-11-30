@@ -6,3 +6,5 @@ This site was created using [**Docsify**](https://docsify.js.org), which is an o
 
 
 {{ site.time | date: '%B %d, %Y' }}
+
+{docsify-updated}
