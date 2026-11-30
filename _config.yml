@@ -1,6 +1,8 @@
 theme: jekyll-theme-hacker
 #theme: jekyll-theme-time-machine
 
+timezone: America/New_York
+
 optional_front_matter:
   enabled: false
 
