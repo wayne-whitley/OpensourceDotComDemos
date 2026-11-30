@@ -1,4 +1,5 @@
-theme: jekyll-theme-hacker
+#theme: jekyll-theme-hacker
+theme: jekyll-theme-cayman
 
 optional_front_matter:
   enabled: false
